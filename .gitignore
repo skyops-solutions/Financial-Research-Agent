@@ -1,0 +1,33 @@
+# Environment
+.env
+
+# Vector store & database
+data/
+
+# Claude AI prompt files
+CLAUDE.md
+docs/phase_*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Output files
+out/
+
